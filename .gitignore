@@ -16,5 +16,3 @@ build/
 *.bin
 *.elf
 *.map
-
-config.bat
